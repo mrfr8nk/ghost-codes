@@ -1,0 +1,12 @@
+{
+  "codes": {
+    "4545": {"note": "initial code", "used": false},
+    "7373": {"note": "acme corp", "used": false},
+    "1111": {"note": "acme corp", "used": false},
+    "2468": {"note": "new batch 1", "used": false},
+    "1357": {"note": "new batch 2", "used": false},
+    "9021": {"note": "new batch 3", "used": false},
+    "4758": {"note": "new batch 4", "used": false},
+    "6093": {"note": "new batch 5", "used": false}
+  }
+}
