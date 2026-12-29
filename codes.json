@@ -1,12 +1,56 @@
 {
   "codes": {
-    "4545": {"note": "initial code", "used": false},
-    "7373": {"note": "acme corp", "used": false},
-    "1111": {"note": "acme corp", "used": false},
-    "2468": {"note": "new batch 1", "used": false},
-    "1357": {"note": "new batch 2", "used": false},
-    "9021": {"note": "new batch 3", "used": false},
-    "4758": {"note": "new batch 4", "used": false},
-    "6093": {"note": "new batch 5", "used": false}
+    "4545": {
+      "note": "initial code",
+      "used": false
+    },
+    "7373": {
+      "note": "acme corp",
+      "used": false
+    },
+    "1111": {
+      "note": "acme corp",
+      "used": false
+    },
+    "2468": {
+      "note": "new batch 1",
+      "used": false
+    },
+    "1357": {
+      "note": "new batch 2",
+      "used": false
+    },
+    "9021": {
+      "note": "new batch 3",
+      "used": false
+    },
+    "4758": {
+      "note": "new batch 4",
+      "used": false
+    },
+    "6093": {
+      "note": "new batch 5",
+      "used": false
+    },
+    "3690": {
+      "note": "new batch 6",
+      "used": false
+    },
+    "8521": {
+      "note": "new batch 7",
+      "used": false
+    },
+    "7042": {
+      "note": "new batch 8",
+      "used": false
+    },
+    "1987": {
+      "note": "new batch 9",
+      "used": false
+    },
+    "5504": {
+      "note": "new batch 10",
+      "used": false
+    }
   }
 }
